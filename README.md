@@ -13,5 +13,3 @@ Just open `index.html` in your browser.
 
 ## Repository Structure
 - `index.html`: Main page structure.
-- `assets/css/style.css`: All styling and animations.
-- `assets/img/`: Folder for local images (if any).
