@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ivory Clinic | Premium Dental Care</title>
+    <!-- Fonts: Playfair Display for Serifs, Inter for Sans-Serif -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        /* 1. CSS VARIABLES - The "Ivory" Aesthetic */
+        :root {
+            --bg-ivory: #F9F7F2;
+            --text-dark: #1A1A1A;
+            --accent: #D4AF37; /* Subtle Gold */
+            --glass: rgba(255, 255, 255, 0.7);
+            --transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        /* 2. RESET & BASE */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            background-color: var(--bg-ivory); 
+            font-family: 'Inter', sans-serif; 
+            color: var(--text-dark);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3 { font-family: 'Playfair Display', serif; font-weight: 400; }
+
+        /* 3. NAVIGATION */
+        nav {
+            position: fixed;
+            top: 0; width: 100%;
+            padding: 2rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 1000;
+            backdrop-filter: blur(10px);
+            background: var(--glass);
+        }
+        .logo { font-family: 'Playfair Display', serif; font-size: 1.5rem; font-weight: 700; letter-spacing: 1px; }
+        .nav-links a { text-decoration: none; color: var(--text-dark); margin-left: 2.5rem; font-size: 0.9rem; font-weight: 500; text-transform: uppercase; letter-spacing: 1px; }
+        .btn-cta { 
+            background: var(--text-dark); color: white !important; 
+            padding: 0.8rem 1.5rem; border-radius: 50px; transition: var(--transition);
+        }
+        .btn-cta:hover { transform: translateY(-2px); opacity: 0.9; }
+
+        /* 4. HERO SECTION */
+        .hero {
+            height: 100vh;
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            align-items: center;
+            padding: 0 5%;
+            padding-top: 80px;
+        }
+        .hero-text h1 { font-size: 5rem; line-height: 1.1; margin-bottom: 2rem; }
+        .hero-text p { font-size: 1.2rem; max-width: 500px; margin-bottom: 2.5rem; opacity: 0.8; }
+        .hero-image {
+            height: 80%;
+            background: url('https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&q=80&w=1000') center/cover;
+            border-radius: 400px 400px 0 0; /* Elegant Arch shape */
+            box-shadow: 0 20px 40px rgba(0,0,0,0.05);
+        }
+
+        /* 5. SERVICES SECTION */
+        .services { padding: 100px 5%; background: white; }
+        .section-title { text-align: center; margin-bottom: 4rem; }
+        .section-title h2 { font-size: 3rem; }
+        
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+        .card {
+            padding: 3rem;
+            border: 1px solid #eee;
+            border-radius: 20px;
+            transition: var(--transition);
+        }
+        .card:hover { border-color: var(--accent); transform: translateY(-10px); }
+        .card h3 { font-size: 1.8rem; margin-bottom: 1rem; }
+        .card p { color: #666; font-size: 1rem; }
+
+        /* 6. RESPONSIVE */
+        @media (max-width: 968px) {
+            .hero { grid-template-columns: 1fr; text-align: center; height: auto; padding-bottom: 50px; }
+            .hero-text h1 { font-size: 3rem; }
+            .hero-text p { margin: 0 auto 2rem; }
+            .hero-image { height: 400px; order: -1; margin-bottom: 50px; }
+            .nav-links { display: none; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">IVORY CLINIC</div>
+        <div class="nav-links">
+            <a href="#">Philosophy</a>
+            <a href="#">Services</a>
+            <a href="#">About</a>
+            <a href="#" class="btn-cta">Book Appointment</a>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Artistry in <br> <i>Modern</i> Dentistry.</h1>
+            <p>Experience a new standard of dental care where luxury meets clinical excellence in the heart of the city.</p>
+            <div class="hero-btns">
+                <a href="#" class="btn-cta">Explore Services</a>
+            </div>
+        </div>
+        <div class="hero-image"></div>
+    </section>
+
+    <section class="services">
+        <div class="section-title">
+            <h2>Our Specialties</h2>
+        </div>
+        <div class="grid">
+            <div class="card">
+                <h3>Aesthetic</h3>
+                <p>Advanced whitening and porcelain veneers designed to create your most confident smile.</p>
+            </div>
+            <div class="card">
+                <h3>Implants</h3>
+                <p>Restoring function and aesthetics with precision-engineered dental implants.</p>
+            </div>
+            <div class="card">
+                <h3>Wellness</h3>
+                <p>Comprehensive oral health maintenance with a focus on long-term preventive care.</p>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
